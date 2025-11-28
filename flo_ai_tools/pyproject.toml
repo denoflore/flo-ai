@@ -11,7 +11,7 @@ packages = [
 
 [tool.poetry.dependencies]
 python = ">=3.9,<4.0"
-redshift-connector = "^2.1.5"
+redshift-connector = "^2.1.7"
 
 [tool.poetry.group.dev.dependencies]
 boto3 = "1.36.1"
